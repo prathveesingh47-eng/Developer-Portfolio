@@ -1,4 +1,5 @@
-# Beginner Developer Ecosystem Portfolio
+# Developer Portfolio
+## BCA Beginner Developer Ecosystem Capstone Project
 
 ## Project Overview
 This capstone project demonstrates beginner-level skills in Linux, Bash scripting, Python API integration, and career portfolio development.
