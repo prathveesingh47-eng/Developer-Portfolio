@@ -1,0 +1,26 @@
+STUDENT RESUME
+
+Name: Prathvee Singh
+Course: Bachelor of Computer Applications (BCA)
+
+CAREER OBJECTIVE
+To develop strong programming and problem-solving skills and build a career in software development.
+
+TECHNICAL SKILLS
+- Python
+- HTML
+- CSS
+- JavaScript
+- Linux
+- Git and GitHub
+
+PROJECTS
+- Hospital Management System
+- Student Profile Web Page
+- API Request Project using Python
+
+EDUCATION
+Bachelor of Computer Applications (BCA)
+
+CAREER GOAL
+To become a skilled software developer.

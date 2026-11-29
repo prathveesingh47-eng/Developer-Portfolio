@@ -1,0 +1,27 @@
+CAREER ROADMAP - PYTHON DEVELOPER
+
+Short-Term Goals:
+- Complete BCA course.
+- Learn Python programming.
+- Improve HTML and CSS skills.
+- Practice Linux commands.
+
+Technical Skills:
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Linux
+- Git and GitHub
+
+Medium-Term Goals:
+- Build real-world projects.
+- Learn Data Handling using Python.
+- Understand APIs.
+- Create a professional portfolio.
+
+Long-Term Goals:
+- Become a Software Developer.
+- Work on real-world applications.
+- Continue learning new technologies.
